@@ -1,0 +1,34 @@
+/bin/
+/target/
+/.settings/
+/.classpath
+.project
+*.log
+*.iml
+.idea/
+.DS_Store
+
+# Eclipse
+/bin/
+/.settings/
+/.classpath
+.project
+
+# Java
+*.class
+bin/
+
+# Build tools
+/target/        # Maven
+/build/         # Gradle
+
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
